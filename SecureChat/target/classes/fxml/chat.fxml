@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ensa.safi.securechat.client.controller.ChatController">
+    <top>
+        <HBox spacing="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <children>
+                <Label text="SecureChat" />
+                <Label fx:id="lockLabel" text="🔒 AES-GCM" style="-fx-text-fill: #2e7d32; -fx-font-weight: bold;"/>
+            </children>
+        </HBox>
+    </top>
+    <center>
+        <SplitPane dividerPositions="0.75">
+            <items>
+                <VBox spacing="5">
+                    <padding>
+                        <Insets top="10" right="10" bottom="10" left="10"/>
+                    </padding>
+                    <children>
+                        <TextArea fx:id="chatArea" editable="false" wrapText="true" prefRowCount="20"/>
+                        <HBox spacing="5">
+                            <children>
+                                <TextField fx:id="inputField" HBox.hgrow="ALWAYS" promptText="Votre message"/>
+                                <Button fx:id="sendButton" text="Envoyer" onAction="#onSend"/>
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+                <VBox spacing="5">
+                    <padding>
+                        <Insets top="10" right="10" bottom="10" left="10"/>
+                    </padding>
+                    <children>
+                        <Label text="Utilisateurs"/>
+                        <ListView fx:id="usersList"/>
+                        <Button text="Quitter" onAction="#onQuit"/>
+                    </children>
+                </VBox>
+            </items>
+        </SplitPane>
+    </center>
+</BorderPane>

@@ -1,0 +1,9 @@
+ensa\safi\securechat\client\controller\LoginController.class
+ensa\safi\securechat\server\SecureChatServer.class
+ensa\safi\securechat\client\controller\ChatController.class
+ensa\safi\securechat\client\controller\SceneNavigator.class
+ensa\safi\securechat\client\net\ChatClient.class
+ensa\safi\securechat\client\SecureChatClientApp.class
+ensa\safi\securechat\common\Message.class
+ensa\safi\securechat\security\CryptoUtils.class
+ensa\safi\securechat\server\ServerClientHandler.class
